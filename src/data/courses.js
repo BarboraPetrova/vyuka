@@ -155,8 +155,8 @@ const algoLecture9 = {
     topic: "Bubble sort a Quick sort",
     date: "24. 11. 2026",
     content: [
-        <>Na začátku hodiny jsme si krátce zopakovali třídicí algoritmus <span>Bubble sort</span> a společně jsme odsimulovali jeho průběh na konkrétním vstupu.</>,
-        <>Hlavním tématem hodiny byl algoritmus <span>Quick sort</span>, který patří mezi algoritmy typu <span>rozděl a panuj</span>. Nejprve jsme si intuitivně vysvětlili roli <span>pivota</span> a následně jsme prošli pseudokód funkcí <span>Quick-Sort a Partition</span>. Průběh funkce Partition i celého algoritmu jsme simulovali na několika vstupech. V závěru jsme se věnovali <span>časové složitosti</span>: v nejhorším případě (např. pro již setříděné pole) je <MathJax inline>{"\\(\\Theta(n^2)\\)"}</MathJax>, v nejlepším a průměrném případě <MathJax inline>{"\\(\\Theta(n \\log n)\\)"}</MathJax>.</>,
+        <>Na začátku hodiny jsme si zopakovali třídicí algoritmus <span>Bubble sort</span> a společně jsme odsimulovali jeho průběh na konkrétním vstupu.</>,
+        <>Hlavním tématem hodiny byl algoritmus <span>Quick sort</span>, který patří mezi algoritmy typu <span>rozděl a panuj</span>. Nejprve jsme si intuitivně vysvětlili roli <span>pivotu</span> a následně jsme prošli pseudokód funkcí <span>Quick-Sort a Partition</span>. Průběh funkce Partition i celého algoritmu jsme odsimulovali.</>,
         <>Studenti by měli být schopni <span>popsat princip Quick sortu, odsimulovat průběh funkce Partition i celého algoritmu na konkrétním vstupu</span> a vysvětlit, kdy nastává nejhorší a kdy nejlepší případ.</>,
         <>Druhou část hodiny jsme věnovali <span>opravě první zápočtové písemky</span> a prošli jsme nejčastější chyby.</>
     ],
@@ -164,8 +164,8 @@ const algoLecture9 = {
         <>Naprogramujte <span>Bubble sort</span> v libovolném programovacím jazyce.</>,
         <>Upravte Bubble sort na tzv. <span>Cocktail shaker sort</span> (známý z přednášky). Průchody se střídají: každý sudý průchod prochází pole <span>zleva doprava</span> a každý lichý průchod <span>zprava doleva</span>.</>,
         <>Naprogramujte <span>Quick sort</span> v libovolném programovacím jazyce.</>,
-        <>Upravte Quick sort na <span>hybridní třídění</span>. Funkci Quick-Sort přidejte parametr <span>hloubka</span>, který udává, kolik rekurzivních volání je nad aktuálním voláním (při prvním volání je hloubka 0 a každé další rekurzivní volání ji zvýší o 1). Pokud hloubka překročí zvolenou hranici <span>MaxDepth</span>, algoritmus už část pole <MathJax inline>{"\\(A[p..r]\\)"}</MathJax> dál nerozděluje, ale setřídí ji některým jednodušším algoritmem (Selection sort, Bubble sort nebo Insertion sort). Hranici zvolte například jako <MathJax inline>{"\\(2 \\lfloor \\log_2 n \\rfloor\\)"}</MathJax>, kde <MathJax inline>{"\\(n\\)"}</MathJax> je velikost celého pole. Vysvětlete, proč taková úprava chrání Quick sort před příliš hlubokou rekurzí v nejhorším případě.</>,
-        <>Upravte Quick sort tak, aby používal <span>3-cestný Partition</span>. Ten rozdělí pole na tři části: prvky <span>menší než pivot</span>, prvky <span>rovné pivotu</span> a prvky <span>větší než pivot</span>. Rekurzivně se pak třídí jen první a třetí část. Porovnejte chování původního a upraveného algoritmu na poli, které obsahuje mnoho stejných prvků (např. samé dvojky).</>
+        <>Upravte Quick sort na <span>hybridní třídění</span>. Funkci Quick-Sort přidejte parametr <span>hloubka</span>, který udává, kolik rekurzivních volání je nad aktuálním voláním (při prvním volání je hloubka 0 a každé další rekurzivní volání ji zvýší o 1). Pokud hloubka překročí zvolenou hranici <span>MaxDepth</span>, algoritmus už část pole <MathJax inline>{"\\(A[p..r]\\)"}</MathJax> dál nerozděluje, ale setřídí ji některým jednodušším algoritmem (Selection sort, Bubble sort nebo Insertion sort). e <MathJax inline>{"\\(n\\)"}</MathJax> je velikost celého pole.</>,
+        <>Upravte Quick sort tak, aby používal <span>3-cestný Partition</span>. Ten rozdělí pole na tři části: prvky <span>menší než pivot</span>, prvky <span>rovné pivotu</span> a prvky <span>větší než pivot</span>. Rekurzivně se pak třídí jen první a třetí část.</>
     ]
 }
 
@@ -174,11 +174,11 @@ const algoLecture10 = {
     topic: "Heap sort a Merge sort",
     date: "1. 12. 2026",
     content: [
-        <>Na hodině jsme probrali dva třídicí algoritmy, jejichž časová složitost v nejhorším případě je <MathJax inline>{"\\(O(n \\log n)\\)"}</MathJax>.</>,
+        <>Na hodině jsme probrali dva třídicí algoritmy, jejichž časová složitost je <MathJax inline>{"\\(\\Theta (n \\log n)\\)"}</MathJax>.</>,
         <>Nejprve jsme se věnovali algoritmu <span>Heap sort</span>. Zavedli jsme si <span>haldu</span> jako pole, které lze znázornit binárním stromem, a vlastnost max-haldy. Poté jsme prošli funkce <span>Max-Heapify, Build-Max-Heap a Heap-Sort</span> a jejich průběh jsme simulovali na konkrétním vstupu.</>,
-        <>Ve druhé části hodiny jsme se věnovali algoritmu <span>Merge sort</span>, který pole rekurzivně rozdělí na poloviny, setřídí je a následně je <span>slije</span> funkcí Merge. Průběh jsme simulovali na konkrétních vstupech a ukázali si, proč je jeho časová složitost vždy <MathJax inline>{"\\(\\Theta(n \\log n)\\)"}</MathJax>. Zmínili jsme také, že Merge sort potřebuje pomocná pole, a proto <span>netřídí na místě</span>. Na závěr jsme Heap sort, Merge sort a Quick sort porovnali z hlediska časové složitosti a paměťových nároků.</>,
+        <>Ve druhé části hodiny jsme se věnovali algoritmu <span>Merge sort</span>, který pole rekurzivně rozdělí na poloviny, setřídí je a následně je <span>slije</span> funkcí Merge. Průběh jsme simulovali na konkrétním vstupu. Zmínili jsme také, že Merge sort potřebuje pomocná pole, a proto <span>netřídí na místě</span>.</>,
         <>Studenti by měli být schopni <span>popsat princip Heap sortu i Merge sortu, odsimulovat jejich průběh na konkrétním vstupu</span> a určit jejich časovou složitost. U Heap sortu by měli umět <span>rozhodnout, zda je dané pole max-halda</span>, a zakreslit ho jako binární strom.</>,
-        <>Na příští hodině budeme psát <span>druhou zápočtovou písemku</span>. Bude obsahovat úlohy na probrané třídicí algoritmy (Insertion sort, Selection sort, Bubble sort, Quick sort, Merge sort a Heap sort), jejich simulaci na konkrétním vstupu, zápis v pseudokódu a určení časové složitosti.</>
+        <>Na příští hodině budeme psát <span>druhou zápočtovou písemku</span>. Bude obsahovat úlohy na probrané třídicí algoritmy (Insertion sort, Selection sort, Bubble sort, Quick sort, Merge sort a Heap sort), jejich simulaci na konkrétním vstupu a zápis v pseudokódu. Další úloha ověří, zda dokážete <span>upravit některý z probraných třídicích algoritmů</span> (podobně jako v domácích úkolech). Na závěr bude <span>kratší úloha na časovou složitost a O-notaci</span>.</>
     ],
     tasks: [
         <>Naprogramujte <span>Merge sort</span> v libovolném programovacím jazyce.</>,
@@ -186,6 +186,14 @@ const algoLecture10 = {
         <>Naprogramujte <span>Heap sort</span> v libovolném programovacím jazyce.</>,
         <>Upravte Heap sort tak, aby kromě pole <MathJax inline>{"\\(A\\)"}</MathJax> dostal na vstupu i <span>porovnávací funkci</span>, podle které bude třídit. Funkce dostane dvě hodnoty stejného typu a vrátí hodnotu typu bool. Hlavička funkce může vypadat například takto: <code>def compare(a: int, b: int) -&gt; bool</code>.</>
     ]
+}
+
+const algoLecture11 = {
+    id: "11",
+    topic: "2. Zápočtová písmeka",
+    date: "8. 12. 2026",
+    content: [],
+    tasks: []
 }
 
 const algoLectures = [
@@ -198,7 +206,8 @@ const algoLectures = [
     algoLecture7,
     algoLecture8,
     algoLecture9,
-    algoLecture10
+    algoLecture10,
+    algoLecture11
 ]
 
 /* --- Algoritmy - kurz ----------------------------------------------------- */
